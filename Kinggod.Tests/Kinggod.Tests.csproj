@@ -1,0 +1,69 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net8.0-windows</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <IsPackable>false</IsPackable>
+        <IsTestProject>true</IsTestProject>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Include="..\Kinggod\Constants\ApiEndpoints.cs" Link="ApiEndpoints.cs" />
+        <Compile Include="..\Kinggod\Constants\MiHoYo\HeaderConstants.cs" Link="HeaderConstants.cs" />
+        <Compile Include="..\Kinggod\Constants\MiHoYo\HeaderSalts.cs" Link="HeaderSalts.cs" />
+        <Compile Include="..\Kinggod\Constants\MiHoYo\HeaderVersions.cs" Link="HeaderVersions.cs" />
+        <Compile Include="..\Kinggod\Models\MiHoYo\Identity\AccountContext.cs" Link="AccountContext.cs" />
+        <Compile Include="..\Kinggod\Models\MiHoYo\Passport\LoginResult.cs" Link="LoginResult.cs" />
+        <Compile Include="..\Kinggod\Models\MiHoYo\Passport\OverseaThirdPartyKind.cs" Link="OverseaThirdPartyKind.cs" />
+        <Compile Include="..\Kinggod\Models\MiHoYo\Passport\Risk.cs" Link="Risk.cs" />
+        <Compile Include="..\Kinggod\Models\MiHoYo\Passport\TokenModels.cs" Link="TokenModels.cs" />
+        <Compile Include="..\Kinggod\Contracts\Services\IBbsRequestBuilder.cs" Link="IBbsRequestBuilder.cs" />
+        <Compile Include="..\Kinggod\Services\MiHoYo\Networking\MiHoYoHeaderFactory.cs" Link="MiHoYoHeaderFactory.cs" />
+        <Compile Include="..\Kinggod\Services\MiHoYo\Passport\OverseaThirdPartyOAuth.cs" Link="OverseaThirdPartyOAuth.cs" />
+        <Compile Include="..\Kinggod\Services\MiHoYo\Passport\PassportTokenExchange.cs" Link="PassportTokenExchange.cs" />
+        <Compile Include="..\Kinggod\Services\MiHoYo\Transport\BbsRequestBuilder.cs" Link="BbsRequestBuilder.cs" />
+        <Compile Include="..\Kinggod\Helpers\AppVersionHelper.cs" Link="AppVersionHelper.cs" />
+        <Compile Include="..\Kinggod\Helpers\DebugLog.cs" Link="DebugLog.cs" />
+        <Compile Include="..\Kinggod\Helpers\HoyolabLanguageHelper.cs" Link="HoyolabLanguageHelper.cs" />
+        <Compile Include="..\Kinggod\Helpers\GameLocalizationOverlay.cs" Link="GameLocalizationOverlay.cs" />
+        <Content Include="..\Kinggod\Assets\Localization\achievements.vi-VN.json"
+                 Link="Assets\Localization\achievements.vi-VN.json" CopyToOutputDirectory="PreserveNewest" />
+        <Compile Include="..\Kinggod\Helpers\LanguagePreferenceResolver.cs" Link="LanguagePreferenceResolver.cs" />
+        <Compile Include="..\Kinggod\ViewModels\Settings\AppLanguage.cs" Link="AppLanguage.cs" />
+        <Compile Include="..\Kinggod\ViewModels\Common\AgreementDocument.cs" Link="AgreementDocument.cs" />
+        <Compile Include="..\Kinggod\Messages\NotificationMessage.cs" Link="NotificationMessage.cs" />
+        <Compile Include="..\Kinggod\Models\Checkin\MiyousheCheckinGame.cs" Link="MiyousheCheckinGame.cs" />
+        <Compile Include="..\Kinggod\Models\Game\ServerType.cs" Link="GameServerType.cs" />
+        <Compile Include="..\Kinggod\Models\MiHoYo\Passport\ActionTicketInfo.cs" Link="ActionTicketInfo.cs" />
+        <Compile Include="..\Kinggod\Models\MiHoYo\Passport\MobileCaptcha.cs" Link="MobileCaptcha.cs" />
+        <Compile Include="..\Kinggod\Models\MiHoYo\Passport\PassportProviders.cs" Link="PassportProviders.cs" />
+        <Compile Include="..\Kinggod\Models\MiHoYo\Passport\PassportResponse.cs" Link="PassportResponse.cs" />
+        <Compile Include="..\Kinggod\Models\MiHoYo\Passport\ThirdPartyToken.cs" Link="ThirdPartyToken.cs" />
+        <Compile Include="..\Kinggod\Services\Account\TokenRefreshService.cs" Link="TokenRefreshService.cs" />
+        <Compile Include="..\Kinggod\Contracts\Services\IUserInfoService.cs" Link="IUserInfoService.cs" />
+        <Compile Include="..\Kinggod\Models\Account\AccountEntry.cs" Link="AccountEntry.cs" />
+        <Compile Include="..\Kinggod\Services\Account\GameAccountStore.cs" Link="GameAccountStore.cs" />
+        <Compile Include="..\Kinggod\Services\Account\GameAccountRegistry.cs" Link="GameAccountRegistry.cs" />
+        <Compile Include="..\Kinggod\Views\Pages\GameSettingsPage.Models.cs" Link="GameSettingsPage.Models.cs" />
+        <Compile Include="..\Kinggod\Services\MiHoYo\Passport\PassportClient.cs" Link="PassportClient.cs" />
+        <Compile Include="..\Kinggod\Services\MiHoYo\Passport\OverseaPassportClient.cs" Link="OverseaPassportClient.cs" />
+        <Compile Include="..\Kinggod\Services\MiHoYo\Passport\PassportDeviceId.cs" Link="PassportDeviceId.cs" />
+        <Compile Include="..\Kinggod\Services\MiHoYo\Passport\PassportHttpUtil.cs" Link="PassportHttpUtil.cs" />
+        <Compile Include="..\Kinggod\Services\MiHoYo\Passport\PassportRsaCrypto.cs" Link="PassportRsaCrypto.cs" />
+        <Compile Include="..\Kinggod\Contracts\Services\ILocalSettingsService.cs" Link="ILocalSettingsService.cs" />
+        <Compile Include="..\Kinggod\Helpers\GameExeManager.cs" Link="GameExeManager.cs" />
+        <Compile Include="..\Kinggod\Helpers\GameProcessHelper.cs" Link="GameProcessHelper.cs" />
+        <Compile Include="..\Kinggod\Helpers\PluginInjectionResolver.cs" Link="PluginInjectionResolver.cs" />
+        <Compile Include="..\Kinggod\Helpers\QuickFpsKeyPressTracker.cs" Link="QuickFpsKeyPressTracker.cs" />
+        <Compile Include="..\Kinggod\Services\App\MemoryOptimizationService.cs" Link="MemoryOptimizationService.cs" />
+        <Compile Include="..\Kinggod\Services\GameServer\GameChunkCache.cs" Link="GameChunkCache.cs" />
+        <Compile Include="..\Kinggod\Services\GameServer\GameDirectoryLock.cs" Link="GameDirectoryLock.cs" />
+        <Compile Include="..\Kinggod\Services\Mcp\McpAgentConfigService.cs" Link="McpAgentConfigService.cs" />
+        <Compile Include="..\Kinggod\ViewModels\Home\HomePredownloadOffer.cs" Link="HomePredownloadOffer.cs" />
+        <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+        <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+        <PackageReference Include="YamlDotNet" Version="18.1.0" />
+        <PackageReference Include="xunit" Version="2.9.2" />
+        <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" PrivateAssets="all" />
+    </ItemGroup>
+</Project>

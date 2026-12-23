@@ -1,6 +1,6 @@
-# Contributing to FufuLauncher
+# Contributing to Kinggod
 
-Thank you for your interest in contributing to FufuLauncher! We welcome all kinds of contributions, including bug reports, feature requests, documentation improvements, translations, and code changes. Please take a moment to read these guidelines before you start.
+Thank you for your interest in contributing to Kinggod! We welcome all kinds of contributions, including bug reports, feature requests, documentation improvements, translations, and code changes. Please take a moment to read these guidelines before you start.
 
 ## Code of Conduct
 
@@ -19,7 +19,7 @@ This project and everyone participating in it is governed by the [Contributor Co
 
 We welcome contributions in many forms:
 
-- Bug reports and feature requests via [GitHub Issues](https://github.com/FufuLauncher/FufuLauncher/issues).
+- Bug reports and feature requests via [GitHub Issues](https://github.com/Kinggod/Kinggod/issues).
 - Documentation improvements.
 - Translations of the user interface and documentation.
 - Code fixes and new features.
@@ -44,18 +44,18 @@ We welcome contributions in many forms:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/FufuLauncher/FufuLauncher.git
+   git clone https://github.com/Kinggod/Kinggod.git
    ```
-2. Open `FufuLauncher.sln` in Visual Studio, or build from the command line:
+2. Open `Kinggod.sln` in Visual Studio, or build from the command line:
    ```bash
-   dotnet build FufuLauncher\FufuLauncher.csproj -c Release
+   dotnet build Kinggod\Kinggod.csproj -c Release
    ```
 
 ### Bumping the launcher version
 
 Change only the four-part `LauncherVersion` in [Version.props](../Version.props).
 The build replaces `@LauncherVersion@` in the output copies of `Update.json` and
-`Plugins/FuFuPlugin/config.ini`. Inno Setup reads the built DLL's file version.
+`Plugins/KinggodPlugin/config.ini`. Inno Setup reads the built DLL's file version.
 The preview workflow supplies its own `InformationalVersion`.
 
 ## How to Report a Bug
@@ -66,7 +66,7 @@ For all other bugs, open an issue using the **Bug Report** template. Please incl
 
 - A clear description of the problem.
 - Detailed steps to reproduce the issue.
-- The FufuLauncher version, game server, and operating system version.
+- The Kinggod version, game server, and operating system version.
 - Relevant logs and screenshots, if available.
 
 ## How to Suggest a Feature or Enhancement
@@ -101,6 +101,6 @@ Open an issue using the **Suggestions & Feature Requests** template. Please desc
 
 ## Community
 
-- Discussions and issue tracking happen on [GitHub](https://github.com/FufuLauncher/FufuLauncher).
-- Project website: [fu1.fun](https://fu1.fun/)
-- Injection module repository: [FufuLauncher.UnlockerIsland](https://github.com/FufuLauncher/FufuLauncher.UnlockerIsland)
+- Discussions and issue tracking happen on [GitHub](https://github.com/Kinggod/Kinggod).
+- Project website: [kinggod.fun](https://kinggod.fun/)
+- Injection module repository: [Kinggod.UnlockerIsland](https://github.com/Kinggod/Kinggod.UnlockerIsland)

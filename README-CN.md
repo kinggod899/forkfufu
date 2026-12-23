@@ -1,13 +1,13 @@
-# [芙芙启动器](https://github.com/CodeCubist/FufuLauncher)
+# [kinggod](https://github.com/kinggod/Kinggod)
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-orange)
 
 ### 一个原神的第三方启动工具，支持游戏注入、自动签到和一些实用小功能。
 
-#### [官方网站](https://fu1.fun/)
+#### [官方网站](https://kinggod.fun/)
 
-#### [注入模块开源地址](https://github.com/CodeCubist/FufuLauncher.UnlockerIsland)
+#### [注入模块开源地址](https://github.com/kinggod/Kinggod.UnlockerIsland)
 
 #### [English](./README.md)
 
@@ -76,4 +76,4 @@
 
 ## 投稿者与审稿人
 
-<a href="https://github.com/FufuLauncher/FufuLauncher/graphs/contributors"><img src="https://contrib.rocks/image?repo=FufuLauncher/FufuLauncher" /></a>
+<a href="https://github.com/Kinggod/Kinggod/graphs/contributors"><img src="https://contrib.rocks/image?repo=Kinggod/Kinggod" /></a>

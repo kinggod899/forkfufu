@@ -1,20 +1,20 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/FufuLauncher/FufuLauncher/master/FufuLauncher/Assets/icon.png" alt="FufuLauncher Logo" width="128" />
-  <h1><a href="https://github.com/CodeCubist/FufuLauncher">FufuLauncher</a></h1>
+  <img src="https://raw.githubusercontent.com/Kinggod/Kinggod/master/Kinggod/Assets/icon.png" alt="Kinggod Logo" width="128" />
+  <h1><a href="https://github.com/kinggod/Kinggod">Kinggod</a></h1>
 </div>
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-orange)
-![Stars](https://img.shields.io/github/stars/CodeCubist/FufuLauncher?style=flat&color=yellow)
-![Downloads](https://img.shields.io/github/downloads/CodeCubist/FufuLauncher/total?style=flat&color=blue)
+![Stars](https://img.shields.io/github/stars/kinggod/Kinggod?style=flat&color=yellow)
+![Downloads](https://img.shields.io/github/downloads/kinggod/Kinggod/total?style=flat&color=blue)
 
 ### A third-party launcher for Genshin Impact, supporting game injection, auto check-in, and some practical utility features.
 
 **If you find this project helpful, please consider giving it a Star to support the development.**
 
-- [Website](https://fu1.fun/) - [Status](https://status.fu1.fun/)
+- [Website](https://kinggod.fun/) - [Status](https://status.kinggod.fun/)
 
-- [Injection Module Open Source Repository](https://github.com/CodeCubist/FufuLauncher.UnlockerIsland)
+- [Injection Module Open Source Repository](https://github.com/kinggod/Kinggod.UnlockerIsland)
 
 - [简体中文](./README-CN.md)
 
@@ -85,4 +85,4 @@ Free code signing is provided by [SignPath.io](https://about.signpath.io), and t
 
 ## Contributors and Reviewers
 
-<a href="https://github.com/FufuLauncher/FufuLauncher/graphs/contributors"><img src="https://contrib.rocks/image?repo=FufuLauncher/FufuLauncher" /></a>
+<a href="https://github.com/Kinggod/Kinggod/graphs/contributors"><img src="https://contrib.rocks/image?repo=Kinggod/Kinggod" /></a>

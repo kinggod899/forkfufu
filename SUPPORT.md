@@ -3,7 +3,7 @@
 ## Documentation First
 
 Before asking for help, please check the official documentation:
-**[https://fu1.fun/docs](https://fu1.fun/docs)**
+**[https://kinggod.fun/docs](https://kinggod.fun/docs)**
 
 It contains documentation and tutorials covering almost everything, with
 detailed categories and full search — most questions can be answered there.
@@ -11,7 +11,7 @@ detailed categories and full search — most questions can be answered there.
 ## Still Need Help?
 
 - **Found a bug?** Open an issue using the *Bug Report* template:
-  [Issues](https://github.com/FufuLauncher/FufuLauncher/issues/new/choose)
+  [Issues](https://github.com/Kinggod/Kinggod/issues/new/choose)
   Please make sure you are on the latest version first.
 - **Have a suggestion or feature request?** Use the *Suggestions & Feature
   Requests* template on the same page.

@@ -1,1 +1,1 @@
-# For details, please see https://fufu.skin
+# For details, please see https://kinggod.skin
